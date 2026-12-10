@@ -52,4 +52,17 @@ body{
 
 .attribution{
     margin-top: 30px;
+    color: #fff;
+}
+.attribution a,
+.attribution a:visited{
+    color: #ff0;
+}
+.attribution a:hover,
+.attribution a:focus-visible{
+    color: #fff;
+}
+.attribution a:focus-visible{
+    outline: 2px solid #fff;
+    outline-offset: 2px;
 }
